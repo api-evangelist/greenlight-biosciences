@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GreenLight Biosciences develops RNA‑based solutions for sustainable agriculture, targeting pests and diseases such as grape powdery mildew, varroa mites, and crop‑specific threats. The company offers a platform for designing and delivering environmentally friendly RNA products, aiming to reduce chemical pesticide use and improve crop yields worldwide. Their technology platform includes discovery, development, and regulatory pathways across the US, EU, and Brazil, with a focus on safety, efficacy, and regulatory compliance.
+GreenLight Biosciences is a public benefit corporation developing RNA‑based solutions for sustainable agriculture and environmental challenges. Their platform creates high‑quality, affordable RNA molecules to protect crops, control pests such as the Colorado potato beetle and Varroa mites, and reduce reliance on chemical pesticides. The company focuses on innovative, eco‑friendly products that aim to improve food security while minimizing ecological impact.
 
-**Areas:** Company · RNA · Agriculture · Sustainable · Biotechnology
+**Areas:** Company · Biotechnology · RNA · Sustainable Agriculture · Environmental Tech
 
 ## GreenLight Biosciences on APIs.io
 
@@ -86,13 +86,13 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://greenlightbiosciences.com/)
+- [Website](https://greenlightbiosciences.com)
 - [Terms of service](https://greenlightbiosciences.com/terms-and-conditions)
 - [Privacy policy](https://greenlightbiosciences.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 6.9** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 8.2** — minimal · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
@@ -100,24 +100,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
+| Developer ergonomics | 6.4 |
 | Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.2** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
